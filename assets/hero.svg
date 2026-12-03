@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+  <title id="title">Fortnite en Linux - guía para tu distribución y tu hardware</title>
+  <desc id="desc">Guía pública de instalación, Easy Anti-Cheat, Secure Boot y dual boot. Incluye PDF y prompt para Codex.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081524"/><stop offset=".6" stop-color="#151437"/><stop offset="1" stop-color="#30215c"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#94a3b8" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1400" height="520" rx="24" fill="url(#bg)"/>
+  <rect width="1400" height="520" rx="24" fill="url(#grid)"/>
+  <path d="M760 -30L1070 520M900 -30L1210 520M1040 -30L1350 520" stroke="#8b5cf6" stroke-width="2" opacity=".18"/>
+  <circle cx="1250" cy="75" r="205" fill="none" stroke="#22d3ee" stroke-opacity=".12" stroke-width="48"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="76" y="55" width="280" height="32" rx="16" fill="#143b49" stroke="#22d3ee" stroke-opacity=".35"/>
+    <text x="95" y="77" fill="#67e8f9" font-size="14" font-weight="700" letter-spacing="2">GUÍA PÚBLICA EN ESPAÑOL</text>
+    <text x="73" y="204" fill="#f8fafc" font-size="91" font-weight="900" letter-spacing="-3">FORTNITE</text>
+    <text x="76" y="301" fill="url(#accent)" font-size="91" font-weight="900" letter-spacing="-3">EN LINUX</text>
+    <text x="80" y="352" fill="#cbd5e1" font-size="24">Tu distribución. Tu hardware. Tu ruta.</text>
+    <text x="80" y="386" fill="#94a3b8" font-size="20">EAC · Secure Boot · GPU · Dual boot con Windows</text>
+    <rect x="80" y="429" width="169" height="36" rx="8" fill="#7c3aed"/>
+    <text x="104" y="453" fill="#fff" font-size="15" font-weight="700">GUÍA COMPLETA</text>
+    <rect x="261" y="429" width="83" height="36" rx="8" fill="#102e3e" stroke="#22d3ee" stroke-opacity=".4"/>
+    <text x="285" y="453" fill="#a5f3fc" font-size="15" font-weight="700">PDF</text>
+    <rect x="357" y="429" width="167" height="36" rx="8" fill="#102e3e" stroke="#22d3ee" stroke-opacity=".4"/>
+    <text x="380" y="453" fill="#a5f3fc" font-size="15" font-weight="700">PROMPT CODEX</text>
+    <rect x="924" y="94" width="389" height="337" rx="18" fill="#091827" fill-opacity=".86" stroke="#a78bfa" stroke-opacity=".35"/>
+    <text x="953" y="132" fill="#94a3b8" font-size="13" font-weight="700" letter-spacing="2">DE LA PRIMERA LECTURA A JUGAR</text>
+    <path d="M973 181V362" stroke="#304c66" stroke-width="2"/>
+    <circle cx="973" cy="183" r="17" fill="#15394a" stroke="#22d3ee"/>
+    <text x="964" y="188" fill="#67e8f9" font-size="12" font-weight="700">01</text>
+    <text x="1007" y="180" fill="#f8fafc" font-size="22" font-weight="700">DESCUBRE</text>
+    <text x="1007" y="206" fill="#94a3b8" font-size="16">Identifica tu equipo</text>
+    <circle cx="973" cy="267" r="17" fill="#25204a" stroke="#a78bfa"/>
+    <text x="964" y="272" fill="#c4b5fd" font-size="12" font-weight="700">02</text>
+    <text x="1007" y="264" fill="#f8fafc" font-size="22" font-weight="700">VERIFICA</text>
+    <text x="1007" y="290" fill="#94a3b8" font-size="16">Valida el arranque EAC</text>
+    <circle cx="973" cy="351" r="17" fill="#0e3d36" stroke="#34d399"/>
+    <text x="964" y="356" fill="#6ee7b7" font-size="12" font-weight="700">03</text>
+    <text x="1007" y="348" fill="#f8fafc" font-size="22" font-weight="700">JUEGA</text>
+    <text x="1007" y="374" fill="#94a3b8" font-size="16">Prueba una partida real</text>
+  </g>
+</svg>
